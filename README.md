@@ -14,17 +14,21 @@
 
 ---
 
-## 👋 Hey junior! Welcome, grab a chai ☕
+## 👋 Arre junior, aao aao! Sit. ☕
 
-I'm **Chandraveer Singh**, from Civil Engineering at IIT (BHU) Varanasi. Yes, *Civil*. So if you're thinking "can I really get into data roles from my branch?", pull up a chair. 🪑 I came here from cement and soil. You'll be fine.
+Chandraveer here, but call me **Polly**. Officially I study **Civil Engineering**. Unofficially, I ran off with Data Science. Don't tell the cement. 🤫
 
-Feeling lost is normal. Opening 37 tabs and studying from none of them is also normal. You don't have to finish this repo today. Just take **one step**, then the next one. 🌱
+So if you're thinking *"bhaiya, can I do this from my branch?"*, look at me. I was supposed to be checking the strength of concrete, and here I am checking p-values.
+
+I know the feeling: 37 tabs open, 12 "complete roadmaps" bookmarked, zero finished. Relax. Close 36. Keep this one. 😌
+
+**One rule:** don't try to finish everything today. You're preparing for placements, not downloading them.
 
 ---
 
-## 🧭 Where are you right now?
+## 🧭 Okay, tell me, what's your scene?
 
-Click the line that sounds like you 👇 (no judgement, we've all been there)
+Click the line that sounds like you 👇 (I won't judge. Much.)
 
 <details>
 <summary><b>😵 "I don't even know where to start"</b></summary>
@@ -40,7 +44,7 @@ Click the line that sounds like you 👇 (no judgement, we've all been there)
 <summary><b>📚 "I've started, but I'm not sure I'm covering everything"</b></summary>
 <br>
 
-Download the checklists in [DataScience](./DataScience) and tick off what you know. The blank boxes are your to-do list.
+Good, you're ahead of the "from Monday" gang. Now download the checklists in [DataScience](./DataScience) and tick off what you know. The blank boxes are your to-do list.
 
 </details>
 
@@ -77,7 +81,7 @@ Breathe. No, closing your eyes and hoping is not a strategy. Go to [Online Asses
 
 ---
 
-## 🗺️ The journey
+## 🗺️ The journey (looks easy in a diagram, I know 😂)
 
 ```mermaid
 flowchart LR
@@ -92,7 +96,7 @@ flowchart LR
 
 ---
 
-## 📂 What's inside
+## 📂 My treasure chest
 
 | Section | What you'll find |
 |---|---|
@@ -111,7 +115,7 @@ flowchart LR
 
 ---
 
-## ✅ Your progress tracker
+## ✅ Be honest, how far have you reached?
 
 Copy this into your notes app and tick as you go:
 
@@ -131,7 +135,7 @@ Copy this into your notes app and tick as you go:
 
 ---
 
-## 💡 Small habits, big difference
+## 💡 Free gyaan (you didn't ask, I'm giving it anyway)
 
 - **Consistency beats marathons.** One night before the OA is not a "roadmap". 🌙
 - **Know your resume.** If you wrote it, they *will* ask it. Yes, even that one line you added for decoration.
@@ -140,7 +144,9 @@ Copy this into your notes app and tick as you go:
 
 ---
 
-## 📬 Stuck somewhere? Say hi!
+## 📬 Stuck? Ping me!
+
+No "sorry to disturb you bhaiya" essays. Just say hi and ask. 🙌
 
 <div align="center">
 
@@ -154,7 +160,7 @@ Copy this into your notes app and tick as you go:
 
 ---
 
-## 🤝 Help the next batch
+## 🤝 Now your turn, don't just take and vanish 👀
 
 Sat for an OA or interview? Share what you were asked! Open a **Pull Request** or an **Issue**. Your five minutes could save a junior five days. Good karma, possibly good placement luck too. 🍀
 
