@@ -4,7 +4,7 @@
 
 ### Data Science · Data Analyst · AI/ML Engineer
 
-*The guide I wished I had when I started preparing.*
+*The guide I wished I had, back when my only strategy was panic.* 😅
 
 ![Made for juniors](https://img.shields.io/badge/Made%20for-Juniors-ff6f61)
 ![IIT BHU](https://img.shields.io/badge/IIT-BHU%20Varanasi-1f6feb)
@@ -14,17 +14,17 @@
 
 ---
 
-## 👋 Hey junior!
+## 👋 Hey junior! Welcome, grab a chai ☕
 
-I'm **Chandraveer Singh**, from Civil Engineering at IIT (BHU) Varanasi. Yes, *Civil*. So if you're thinking "can I really get into data roles from my branch?", pull up a chair. 🪑
+I'm **Chandraveer Singh**, from Civil Engineering at IIT (BHU) Varanasi. Yes, *Civil*. So if you're thinking "can I really get into data roles from my branch?", pull up a chair. 🪑 I came here from cement and soil. You'll be fine.
 
-Feeling lost is normal. You don't have to finish this repo today. Just take **one step**, then the next one. 🌱
+Feeling lost is normal. Opening 37 tabs and studying from none of them is also normal. You don't have to finish this repo today. Just take **one step**, then the next one. 🌱
 
 ---
 
 ## 🧭 Where are you right now?
 
-Click the line that sounds like you 👇
+Click the line that sounds like you 👇 (no judgement, we've all been there)
 
 <details>
 <summary><b>😵 "I don't even know where to start"</b></summary>
@@ -48,7 +48,7 @@ Download the checklists in [DataScience](./DataScience) and tick off what you kn
 <summary><b>⏰ "My online assessment is coming!"</b></summary>
 <br>
 
-Breathe. Then go to [Online Assessment](./Online%20Assessment) and [PYQs](./PYQs).
+Breathe. No, closing your eyes and hoping is not a strategy. Go to [Online Assessment](./Online%20Assessment) and [PYQs](./PYQs).
 
 </details>
 
@@ -56,13 +56,15 @@ Breathe. Then go to [Online Assessment](./Online%20Assessment) and [PYQs](./PYQs
 <summary><b>🎤 "I have an interview soon"</b></summary>
 <br>
 
-Head to [Interview Guidance](./Interview_Guidance), then practise with the [InfoEdge material](./Infoedge).
+"Tell me about yourself" is coming. Don't start from your birth. 👶 Head to [Interview Guidance](./Interview_Guidance), then practise with the [InfoEdge material](./Infoedge).
 
 </details>
 
 ---
 
 ## 🎭 Pick your role
+
+*Like picking a character in a game, except this one pays.* 🎮
 
 | Role | What you mostly do | Focus on |
 |---|---|---|
@@ -71,7 +73,7 @@ Head to [Interview Guidance](./Interview_Guidance), then practise with the [Info
 | ⚙️ **ML Engineer** | Put models into production | DSA, ML, system design, deployment |
 | 🤖 **AI Engineer** | Build apps on top of LLMs | Python, APIs, RAG, agents |
 
-> Job titles overlap a lot, so **always read the job description**.
+> Job titles overlap a lot (some "Data Scientists" mostly make Excel sheets 👀), so **always read the job description**.
 
 ---
 
@@ -124,16 +126,17 @@ Copy this into your notes app and tick as you go:
 [ ] One-page resume
 [ ] Aptitude and puzzles practice
 [ ] Mock interviews with a friend
+[ ] Stopped saying "I'll start from Monday"
 ```
 
 ---
 
 ## 💡 Small habits, big difference
 
-- **Consistency beats marathons.** A little every day adds up.
-- **Know your resume.** Be ready to defend every line on it.
-- **Say it out loud.** If you can't explain it to a friend, revise it once more.
-- **Don't compare timelines.** Your friend's Day 1 offer says nothing about your worth.
+- **Consistency beats marathons.** One night before the OA is not a "roadmap". 🌙
+- **Know your resume.** If you wrote it, they *will* ask it. Yes, even that one line you added for decoration.
+- **Say it out loud.** If your friend looks confused, revise. If your friend falls asleep, shorten. 😴
+- **Don't compare timelines.** Your friend's Day 1 offer says nothing about your worth. Take the treat from them and get back to work. 🍕
 
 ---
 
@@ -153,7 +156,7 @@ Copy this into your notes app and tick as you go:
 
 ## 🤝 Help the next batch
 
-Sat for an OA or interview? Share what you were asked! Open a **Pull Request** or an **Issue**. Your five minutes could save a junior five days.
+Sat for an OA or interview? Share what you were asked! Open a **Pull Request** or an **Issue**. Your five minutes could save a junior five days. Good karma, possibly good placement luck too. 🍀
 
 ---
 
@@ -162,6 +165,8 @@ Sat for an OA or interview? Share what you were asked! Open a **Pull Request** o
 ### 🌟 If this helped you, star the repo and pass it on!
 
 **All the best. You've got this.** 💪
+
+*P.S. When you get the offer, the party is on you.* 🎉
 
 *Made with ❤️ by Chandraveer Singh (Polly)*
 
