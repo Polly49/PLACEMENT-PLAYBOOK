@@ -137,6 +137,20 @@ Copy this into your notes app and tick as you go:
 
 ---
 
+## 📬 Stuck somewhere? Say hi!
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/chandraveer-singh-656706322/)
+[![Email](https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chandraveersinghsodha49@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chandraveerx/)
+
+📧 chandraveersinghsodha49@gmail.com
+
+</div>
+
+---
+
 ## 🤝 Help the next batch
 
 Sat for an OA or interview? Share what you were asked! Open a **Pull Request** or an **Issue**. Your five minutes could save a junior five days.
