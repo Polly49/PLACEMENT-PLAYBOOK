@@ -14,7 +14,7 @@
 
 ---
 
-## 👋 Arre junior, aao aao! Sit. ☕
+## 👋 Preparing For DS/AI-ML/DA (Pull up a chair 🪑)
 
 Chandraveer here, but call me **Polly**. Officially I study **Civil Engineering**. Unofficially, I ran off with Data Science. Don't tell the cement. 🤫
 
