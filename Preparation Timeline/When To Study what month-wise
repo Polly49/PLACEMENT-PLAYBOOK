@@ -1,4 +1,197 @@
-One of the biggest doubts I faced during my preparation was knowing **what to study, when to study it, and whether I was focusing on the right topics at the right time.
+## 🗓️ What to Study, and When?
 
-To help with this, I've put together a month-wise roadmap suggesting when you should aim to complete each topic. 
-This will give you a fair idea of whether your preparation is on the right track and progressing at the right pace.
+One of my biggest doubts during preparation was this:
+**"What should I study, when should I study it, and am I even focusing on the right things?"** 🤔
+
+Some days I felt like a topper. Some days I felt I was preparing for the wrong exam altogether. 😅
+
+So here's a **month-wise roadmap** for you, showing by when you should aim to finish each topic.
+
+Think of it as **Google Maps for placements** 🗺️. It will tell you whether you're on the right route and moving at a good pace. Missed a turn? Relax, we'll *reroute*. Just don't park the car and sleep. 😴
+
+**Seatbelt on? Let's start!** 🚗💨
+
+---
+
+## 🚦 Before We Hit the Road
+
+This roadmap starts from **January**. Why? Whether you prepared a lot for internships, or even bagged one, hearing *"yes, you can still do this if you start in January"* feels pretty relaxing. 😌
+
+**But wait!** ✋ If you're reading this more than a year early, **don't wait for January.** The longer you work on something, the better you get at it. Your future self will send you a thank-you note. 💌
+
+**So, start the car! 🚗 First stop: January.**
+
+---
+
+## 🌱 Phase 1 (Jan – mid March): New Year, new me (for real this time)
+
+I know you're **full of energy** right now and feel you can start anything. Still, **don't jump straight into ML.** It needs some prerequisites first. 🧘
+
+### 🐍 Step 1: Python (10-14 days)
+
+Take a simple **one-shot of 10-12 hours** and finish it fast. College has already made us specialists in covering one-shots at **2x speed**, and that skill will help a lot on this journey. 😎
+
+### 🧩 Step 2: DSA, from January itself
+
+Yes, in **Python**. And yes, you heard right: **DSA from January!**
+
+DSA needs time, and the time it needs is **infinity** ♾️. Give it that time, because it leads to lots of shortlists. *(I got 13.)*
+
+- Start with **Striver's A2Z Sheet**, then do it again and again. That is more than sufficient.
+- Aim for **at least 2 questions daily**, even while ML is going on.
+- Give contests if you like, but they aren't high priority for these roles.
+
+### 📊 Step 3: Stats, then NumPy and Pandas
+
+- **Stats** from **CampusX**. It will help you understand ML much better.
+- Then two small one-shots: **NumPy** and **Pandas**. That's it.
+
+> 📺 For AI/ML videos, follow **CampusX**, unless I suggest something separately.
+
+### 🎢 Step 4: The ML roller coaster (starts around 25-26 January)
+
+Right after **Kashiyatra**. Enjoy those DJ nights 🎶, but make sure the prerequisites above are **done** before them.
+
+CampusX has about **134 videos** for this.
+
+| When | Videos a day | Mood |
+|---|---|---|
+| First few days | 5-8 | 🔥 "I'll finish this in two weeks!" |
+| By day 4 onwards | 3 | 🙂 Reality says hello |
+
+At 3 a day, counting the motivated days, the low days, **mid-sems** and sick leaves *(remember, we don't get casual leaves in between)* 🤒, you can finish around **mid March**.
+
+### 📝 Make notes, and make them beautiful
+
+Do this for your **whole placement prep**. In your low times, those notes will rescue you.
+
+### 🔁 Revise, or forget
+
+CampusX teaches amazingly well, and you'll understand things in depth. But after 4 days of new videos, you'll remember **nothing**. 🫠
+
+So revise **at least 30 minutes a day**:
+
+1. **First 15 minutes:** take a topic, go through your notes and discuss it with **Claude**. This covers what you learned.
+2. **Next 10 minutes:** keep discussing to **connect the dots** with your stats knowledge, and pick up things the videos didn't cover.
+
+### ✅ Checkpoint: by mid March
+
+- [ ] Python, Stats, NumPy and Pandas done
+- [ ] CampusX ML videos completed, with notes
+- [ ] DSA practice running daily
+- [ ] Daily revision habit in place
+
+---
+
+## 🧱 Phase 2 (mid March – 15 May): Foundation, civil engineer style
+
+### 🏖️ First, a vacation (5 days)
+
+You've finished all of Machine Learning. You deserve one!
+
+But this doesn't mean *only* enjoy. Enjoy, **and** treat it as buffer time for your backlog, which I fully trust you will have. 😂
+
+### 🧠 21 March: Deep Learning begins
+
+Yes, you're about to sound like a serious think tank. 🤓
+
+| When | Videos a day | Mood |
+|---|---|---|
+| First 4 days | 5 (20 videos done!) | 🚀 "I am unstoppable" |
+| After that | 3 | 🤚 Reality slaps |
+
+There are **84 videos**, including the OG topic: **Transformers** 🤖. Finish them by **24 April**.
+
+[COVER THE NLP PLAYLIST FIRST 5VDOS BEFORE JUMPING TO TRANSFORMERS].
+
+I know the **End Sem** will be saying hi by then, and it's tight. But wrap this up **before you go home or join your intern office!**
+
+### 🔁 What about revising ML?
+
+Covering DL *and* revising ML won't be possible in this phase. **Don't worry, leave it.** This time, **revise DL in parallel** and get it completed.
+
+### 🏕️ Vacation number two (till 10 May)
+
+I know you'll be angry, because this "vacation" contains the **mental punches of End Sems**. 🥊 Please survive them.
+
+Then you'll need a few survival days, so go home, eat home food and rest. 🏡
+
+### 🔥 15 May: the comeback
+
+Take your break, and we restart on **15 May**. I chose it because it will mostly be **result day**, so come back in full *"Thukra Ke Mera Pyaar"* comeback mode. 😤
+
+### ✅ Checkpoint: before you go home
+
+- [ ] All 84 Deep Learning videos done, Transformers included
+- [ ] DL revised alongside
+- [ ] ML backlog cleared
+- [ ] DSA streak still alive
+
+---
+
+## ☀️ Phase 3 (15 May – Jul): Summer Break ~ THE MOST IMPORTANT PHASE OF THIS WHOLE PLACEMENT PREP~ THIS WILL DECIDE THE CTC!
+
+So here in this phase i will cover mostly the time table of people being at home without intern. Its ok i was also the one! So people at intern please manage those 2month accordingly(Infact work hard to get the PPO)
+So here we are at the stage hopefully completed all the ML,DL and Stats and i truly believe that you remember nothing! because  you won't be this much puntual how i am aspecting, but this time no help for you like i
+am giving buffer time but i am good person let say i gave you 3 days more for it to complete all the DL knowledge!
+
+So lets start working hard from 18th May and remember this is exactly 2month at home and this time try to join Library(local) if possible or make some seperate space from family activity for studies! and now honestly
+If you want to start enjoying from december 1 start studying atleast 8-9 hours a day (humble request)....
+
+Take those left over days of May covering Stats,Prob,ML and DL Nicely such that you are good to go!.... From 1 June we will study SQL  in next 10-12 days 9 vdos playlist from CampusX 2hours long vdos in 
+total (15 hours material try to complete it nicely by covering the vdo and practicing the task in its description box of each vdo it)
+Now from 15th June start practicing Leetcode(105 Questiong yes not leetcode 50 i want you to  practice leetcode 105 in total free SQL question Of leetcode you will get it by applying filter on problem section of LC)
+Since you are allready practicing 3q DSA(Yes I had increased the no. to three now because you are mature enough now) and 3q SQL it will take your at most 4hours! 
+
+Now rest time will be given to learning projects which can be any project you can do it is not your main resume project it is the project which will make you learn how to code 
+(Remember Infoedge Round 3 ["https://github.com/Polly49/PLACEMENT-PLAYBOOK/blob/main/Infoedge/interview_exp.md"] read here)! Randomly take any dataset from kaggle and start doing any preprocessing and understand from 
+Claud that what can you do better for next 15-20 Days (Specially understand how to use ColumnTransformers,Pipeline,train-test-split,evaluation,problem statement requirement and its solution)!
+
+Now since you better understood ML,DL,SQL and hands-on practice of concepts!
+
+Now this is the time of July early and you will be confused that what to make as my resume projects is it good project or not! So see your seniors resume at this time and whether copy it and start understanding it
+deeply or start making yours i did my own and honestly your own project will make you confident in interviews! so please make it yours (Try atleast). Also before again reaching college You have to finish the another playlist!
+The Langchain play list from campusX and at the same time we will start preparing for OA (Aptitude)~ This is the part you can't ignore it feels like that you can do it easily but honestly without knowing the tricks
+You can't do it how company want you to do it!
+
+So early july start working with Aptitude in late night because it won't let you feel sleepy and it will be interesting and Langchain playlist parallely!
+
+How to do this aptitude:-
+- So this aptitude Stuff should be practice with Time Series Module can be access with this link ["https://drive.google.com/drive/folders/1xyNjwZ0gCW4WbmNAnstC_gaVr3_-xKWx"] ~ This drive link contain topics according
+to the importance level so do in the same order according to the given in drive step wise! 
+- You have to first see the vdo of any one shot of each topic probably (2-3 hour long or 4hour long with practice) because it will contain all the tricks! now start practicing from 
+time series module (Conceptual Exercise and the A exercise only as of now do not do B because we will use B exercise for revision in each topic!)
+
+
+About Langchain Play list :-
+
+Honestly you will love this alot! Because you will be very curios to see those vdos because it is very interesting skill that allows you to use your DSA knowledge and chatBot making! You will feel As AI-Engineer!
+For the very first Time!. Do it with this motivation and complete it before reaching your new hostel.
+
+
+So we are allready at the stage of coming back to college so i am giving another 3-4 days of spending time with family and have some delicious food at home because this time the wait of coming back to home will be
+mostly 5months long! so enjoy at home!
+
+And come back till 22 july because our next phase will start from the late july only not early August!(And please remember these 7 days will matter it is not that casual now!)
+
+---
+
+## 📄 Phase 4 (Aug – Sep): One page, zero lies
+
+So now we are back at college and with more seriousness! and honestly with more uncertainity and nervousness of prep status but trust me if your doing all this you are on right track!
+I had started going to reading room as i was going earlier and given same morning 4 hours to DSA and SQL practice (You may complete leetcode 105Q ~ either do it again and again or start doing practice on 
+DataLemur,Hackerank,etc)
+Now since we had covered most of the thing now we did daily dedicated revision session of 2.5hours i gave it after lunch and 45min nap at room! reaching library back at 3pm! In this revision time you will start 
+making short notes of your notes of ML and DL mostly .stats needs practice now so practice stats and langchain needs just code reviews and concept Refreshing(Specially try to understand Advanced RAG System 
+(Mostly retrieval techniques! and rerankings)). Please do not avoid it!
+
+Now we will continue our Aptitude technique in the night 10pm to 1 am . (At reading room~ for me)
+
+
+---
+
+## 🔥 Phase 5 (Oct – Nov): It's getting real
+
+🚧 *Coming soon*
+
+---
